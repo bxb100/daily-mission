@@ -14,7 +14,7 @@ ghcr.io:
       - noml
       - latest
     immich-app/postgres:
-      - 14-vectorchord0.4.3-pgvectors0.2.0
+      - 19-vectorchord1.5.0-upgrade
 docker.io:
   images:
     openlistteam/openlist:
